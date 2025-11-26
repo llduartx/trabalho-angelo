@@ -1,0 +1,53 @@
+[
+  {
+    "_livro": {
+      "_titulo": "Entendendo Algoritmos",
+      "_autor": " Aditya Y. Bhargava",
+      "_isbn": "8575225634",
+      "_anoPublicacao": 2017,
+      "_emprestado": false
+    },
+    "_membro": {
+      "_nome": "Gabriel",
+      "_endereco": "Rua",
+      "_telefone": "98413",
+      "_matricula": "1234"
+    },
+    "_dataEmprestimo": "2025-11-26T22:06:38.399Z",
+    "_dataDevolucao": "2025-11-26T22:16:57.246Z"
+  },
+  {
+    "_livro": {
+      "_titulo": "Livro Disponivel",
+      "_autor": "Autor",
+      "_isbn": "ISBN-LIVRE",
+      "_anoPublicacao": 2020,
+      "_emprestado": true
+    },
+    "_membro": {
+      "_nome": "Membro Ativo",
+      "_endereco": "Endereço",
+      "_telefone": "Tel",
+      "_matricula": "MAT-ATIVO"
+    },
+    "_dataEmprestimo": "2025-11-26T23:19:28.077Z",
+    "_dataDevolucao": null
+  },
+  {
+    "_livro": {
+      "_titulo": "Livro Disputado",
+      "_autor": "Autor",
+      "_isbn": "ISBN-DISPUTA",
+      "_anoPublicacao": 2021,
+      "_emprestado": true
+    },
+    "_membro": {
+      "_nome": "Primeiro",
+      "_endereco": "End",
+      "_telefone": "Tel",
+      "_matricula": "M1"
+    },
+    "_dataEmprestimo": "2025-11-26T23:19:28.100Z",
+    "_dataDevolucao": null
+  }
+]

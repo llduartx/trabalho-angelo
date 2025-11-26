@@ -1,0 +1,32 @@
+[
+  {
+    "_nome": "Gabriel",
+    "_endereco": "Rua",
+    "_telefone": "98413",
+    "_matricula": "1234"
+  },
+  {
+    "_nome": "Gabriel Teste",
+    "_endereco": "Pelotas, RS",
+    "_telefone": "55984840000",
+    "_matricula": "MAT-TESTE"
+  },
+  {
+    "_nome": "Membro Ativo",
+    "_endereco": "Endereço",
+    "_telefone": "Tel",
+    "_matricula": "MAT-ATIVO"
+  },
+  {
+    "_nome": "Primeiro",
+    "_endereco": "End",
+    "_telefone": "Tel",
+    "_matricula": "M1"
+  },
+  {
+    "_nome": "Segundo",
+    "_endereco": "End",
+    "_telefone": "Tel",
+    "_matricula": "M2"
+  }
+]
